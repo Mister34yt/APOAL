@@ -1,0 +1,60 @@
+À PRENDRE OU À LAISSER — VERSION RESPONSIVE
+
+1. Décompresse ce dossier.
+2. Copie tes propres fichiers audio (que tu es autorisé à partager) dans le dossier sons/.
+3. Respecte les noms de fichiers, les majuscules et les extensions ci-dessous.
+4. Héberge index.html et le dossier sons/ ENSEMBLE, sur le même site statique.
+5. Envoie à tes amis l’adresse du site.
+
+Le GIF/fond et la sonnerie du téléphone sont déjà incorporés au HTML. Les autres sons ne sont pas inclus.
+Si un fichier audio n’est pas disponible, le jeu reste jouable. Certains navigateurs exigent une interaction avant le son.
+
+FICHIERS AUDIO ATTENDUS DANS sons/ :
+flyoutSound: Woosh.wav
+redSound: Woosh.wav
+bankerMusic: jean-michel-bernard-banque-musique-de-a-prendre-ou-a-laisser_tOa2PXFT.mp3
+drumRoll: apoal-bo-roulement-de-tambour-2004-2020.wav
+boxOpenSound: BoxOpen.wav
+finalGainJingle: apoal-bo-de-lemission-total-des-gains-offre-accepte-2004-2006.mp3
+music1: deal-or-no-deal-rounds-1-3-music-s3-cleanest.mp3
+music2: deal-or-no-deal-rounds-4-5-music-s3-cleanest.mp3
+music3: deal-or-no-deal-rounds-6-9-music-s3-cleanest.mp3
+music4: jean-michel-bernard-nappexplic-musique-de-a-prendre-ou-a-laisser.wav
+music5: apoal-bo-de-lemission-nappe-suite-2004-2015.wav
+music6: jean-michel-bernard-gen-fin-musique-de-a-prendre-ou-a-laisser.mp3
+music7: bad-2012-remaster_Xw8pEpq6.mp3
+music8: mountain-crew-ab-auf-die-wiesn-offizielles-musikvideo_iCzcJ8dh.mp3
+music9: Alexander Rybax Fairytale Lyrics.mp3
+music10: sweet-caroline-party-remix_xPe7OFxF.mp3
+music11: Jeck Carla La recette Clip officiel.mp3
+music12: little less.mp3
+music13: war-adagio.wav
+music14: A time for us.wav
+music15: adagio-pour-cordes-op-11a.mp3
+music16: titans.mp3
+music17: Vangelis - Conquest of paradise.mp3
+music18: hans-zimmer-and-lisa-gerrard-sorrow.mp3
+music19: la-valse-damelie-version-orchestre.mp3
+music20: Le dernier des Mohicans.wav
+music21: rock-that-body_TsLPgAgP.mp3
+music22: pearl-harbor-and-then-i-kissed-him_agoWuk5t.mp3
+music23: Apoal_Sinistrose-1.wav
+music24: troy_UHi9B3sa.mp3
+music25: Fendi Gang.mp3
+music26: marou-chenko-nagasaki-lyrics-video_Ke1L9DgN.mp3
+music27: al-bano-romina-power-felicita-1_2MXKeV2e.mp3
+music28: speciale-1-million-avec-gad-elmaleh-patrick-timsit-prime-1-integral-a-prendr_dAgUuFFd.mp3
+music29: Bruno Coulais - Norbu (Cordes) (1).mp3
+music30: The Promise (1).mp3
+music31: the-clock-1_SjQu8Mq2.mp3
+music32: le-mepris-contempt-theme-de-camille.wav
+music33: eternal-alexander_gSk0kSq9.mp3
+jackpotMusic: celebration-million.mp3 (musique du million ; sinon sélection sur l’accueil)
+
+Sur téléphone : touche une boîte pour l’ouvrir. Active « Suspense », puis touche la boîte choisie pour lancer les 10 secondes. Le mode banque automatique est recommandé. La régie manuelle reste dans une autre fenêtre.
+
+Pupitre : la boîte du candidat se place à côté du récapitulatif ; touche-la en finale pour l’ouvrir. En cas d’échange, la nouvelle boîte prend sa place.
+
+Introduction en banque automatique : « TIRER AU SORT LA BOÎTE » lance deux projecteurs aux déplacements fluides pendant 10 secondes. Les faisceaux se rejoignent sur la boîte tirée au sort. Le bouton « GAINS » lance le panneau noir du titre, les deux lumières opposées, le retournement qui révèle le gros lot, puis le reste du tableau. La régie manuelle garde son fonctionnement.
+
+Joueur vs Banquier (local) : sélectionnez ce réglage dans « Gestion de la banque », puis lancez le mode classique ou Mission 1 million. Sur le même appareil, le candidat détourne le regard lors de l’écran de passation. Le banquier confirme son accès pour voir les montants des boîtes, puis masque les informations. Avant chaque appel, il choisit la somme, un échange ou, si un gain est acquis, un COME BACK. La validation masque l’écran privé et déclenche la sonnerie. Lors des rappels de finale, il peut aussi conserver une offre avec un ultimatum de 10 s, modifier la proposition ou ne pas rappeler. Les écrans confidentiels sont réinitialisés à la reprise de partie. Ce mode local repose sur le respect de la passation : il ne protège pas contre l’inspection du code ou du stockage du navigateur. La banque automatique propose désormais au maximum deux échanges, sans obligation. Les COME BACK sont moins fréquents, espacés et jamais juste après un accord.
